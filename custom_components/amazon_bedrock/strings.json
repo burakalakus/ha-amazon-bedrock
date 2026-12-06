@@ -1,0 +1,40 @@
+{
+  "title": "Amazon Bedrock",
+  "config": {
+    "step": {
+      "reuse": {
+        "title": "Reuse AWS Transcribe authentication",
+        "description": "Uses existing local certificate settings. A synthetic paid inference validates access. Global profiles can route outside the EU.",
+        "data": {
+          "source": "Transcribe integration",
+          "role_alias": "IoT role alias",
+          "region": "Bedrock region",
+          "model_id": "Model or inference profile ID",
+          "max_tokens": "Maximum output tokens"
+        }
+      },
+      "manual": {
+        "title": "AWS IoT certificate authentication",
+        "description": "Enter existing local certificate paths. A synthetic paid inference validates access.",
+        "data": {
+          "cert_path": "Certificate path",
+          "key_path": "Private key path",
+          "ca_path": "Root CA path",
+          "thing_name": "IoT Thing name",
+          "cred_endpoint": "IoT credential endpoint",
+          "role_alias": "IoT role alias",
+          "region": "Bedrock region",
+          "model_id": "Model or inference profile ID",
+          "max_tokens": "Maximum output tokens"
+        }
+      }
+    },
+    "error": {
+      "access_denied": "Bedrock access denied. Verify IAM model and inference profile permissions.",
+      "cannot_connect": "Connection or inference test failed. Verify certificates, alias, region and model."
+    },
+    "abort": {
+      "already_configured": "This Bedrock provider is already configured."
+    }
+  }
+}

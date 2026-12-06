@@ -1,0 +1,5 @@
+{
+  "name": "Amazon Bedrock AI Task",
+  "homeassistant": "2026.11.0",
+  "render_readme": true
+}

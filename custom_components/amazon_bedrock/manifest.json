@@ -1,0 +1,19 @@
+{
+  "domain": "amazon_bedrock",
+  "name": "Amazon Bedrock",
+  "version": "0.1.0",
+  "config_flow": true,
+  "dependencies": [
+    "ai_task"
+  ],
+  "documentation": "https://github.com/burakalakus/ha-amazon-bedrock",
+  "codeowners": [
+    "@burakalakus"
+  ],
+  "iot_class": "cloud_push",
+  "integration_type": "service",
+  "requirements": [
+    "boto3>=1.42.0",
+    "jsonschema>=4.18.0"
+  ]
+}
